@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group 2 Portfolio - University of Eastern Pangasinan</title>
+<link rel="stylesheet" href="animate.min.css">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #b983ff, #6a11cb, #2575fc);
+        color: #f1f1f1;
+        text-align: center;
+        overflow-x: hidden;
+        position: relative;
+        min-height: 100vh;
+    }
+
+    .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(20, 20, 20, 0.55);
+        z-index: -1;
+        backdrop-filter: blur(3px);
+    }
+
+    header {
+        position: relative;
+        background: rgba(40, 40, 40, 0.75);
+        color: #fff;
+        padding: 80px 20px 100px;
+        border-radius: 0 0 60px 60px;
+        box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    header img.logo {
+        position: absolute;
+        top: 25px;
+        left: 40px;
+        width: 90px;
+        border-radius: 10px;
+    }
+
+    header h1 {
+        font-size: 3em;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+        text-shadow: 2px 3px 10px rgba(0,0,0,0.35);
+    }
+
+    header h3 {
+        font-weight: 400;
+        font-size: 1.4em;
+        color: #d3bdfc;
+    }
+
+    header::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        background: url('wave.svg') no-repeat center bottom;
+        background-size: cover;
+        opacity: 0.8;
+    }
+
+    p.intro {
+        max-width: 850px;
+        margin: 60px auto 30px;
+        line-height: 1.8;
+        color: #f5f5f5;
+        font-size: 1.15em;
+        background: rgba(0, 0, 0, 0.4);
+        padding: 20px 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        margin-top: 50px;
+        font-size: 2.3em;
+        color: #fff;
+        position: relative;
+        display: inline-block;
+        padding-bottom: 10px;
+    }
+
+    h2::after {
+        content: "";
+        width: 60%;
+        height: 4px;
+        background: linear-gradient(90deg, #b983ff, #f8cdda);
+        position: absolute;
+        left: 20%;
+        bottom: 0;
+        border-radius: 2px;
+    }
+
+    .members {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        justify-items: center;
+        gap: 40px;
+        padding: 60px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .member {
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 25px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        width: 260px;
+        transition: all 0.4s ease;
+    }
+
+    .member:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    .member img {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #b983ff;
+        margin-bottom: 15px;
+        transition: 0.3s;
+    }
+
+    .member:hover img {
+        transform: scale(1.05);
+        border-color: #f8cdda;
+    }
+
+    .member h3 {
+        color: #fff;
+        font-size: 1.2em;
+        margin-bottom: 6px;
+    }
+
+    .role {
+        color: #d3bdfc;
+        font-size: 0.95em;
+        margin-bottom: 15px;
+    }
+
+    .visit {
+        display: inline-block;
+        background: linear-gradient(135deg, #b983ff, #6a11cb);
+        color: white;
+        text-decoration: none;
+        padding: 10px 22px;
+        border-radius: 30px;
+        font-weight: bold;
+        font-size: 0.95em;
+        transition: all 0.3s ease;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    .visit:hover {
+        background: linear-gradient(135deg, #a06bff, #2575fc);
+        transform: scale(1.08);
+    }
+
+    footer {
+        background: rgba(0, 0, 0, 0.65);
+        color: white;
+        padding: 40px 0 35px;
+        margin-top: 70px;
+        border-top-left-radius: 50px;
+        border-top-right-radius: 50px;
+        box-shadow: 0 -5px 25px rgba(0,0,0,0.25);
+    }
+
+    footer img {
+        width: 85px;
+        margin-bottom: 10px;
+    }
+
+    footer p {
+        margin: 5px 0;
+        font-size: 0.95em;
+        color: #d6c9f9;
+    }
+</style>
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <header class="animate__animated animate__fadeInDown">
+        <img src="uep-logo.png" alt="University Logo" class="logo">
+        <h1 class="animate__fadeInDown">Group 2 Portfolio</h1>
+        <h3 class="animate__fadeInUp">University of Eastern Pangasinan</h3>
+    </header>
+
+    <p class="intro animate__animated animate__fadeInUp">
+        Welcome to our <b>Group 2 Portfolio</b>! We are proud students of the <b>University of Eastern Pangasinan</b>.
+        Our team embodies collaboration, creativity, and innovation — working together to bring projects to life with passion and dedication.
+    </p>
+
+    <h2 class="animate__animated animate__fadeIn">Meet Our Members</h2>
+
+    <section class="members">
+        <div class="member animate__animated animate__fadeInUp">
+            <img src="jeremy.jpg" alt="Jeremy Kim Jovenal">
+            <h3>Jeremy Kim Jovenal</h3>
+            <p class="role">Leader</p>
+            <a href="jeremy.html" class="visit">Visit Portfolio</a>
+        </div>
+
+        <div class="member animate__animated animate__fadeInUp">
+            <img src="antonette.jpg" alt="Antonette Barroga Edic">
+            <h3>Antonette Barroga Edic</h3>
+            <p class="role">Member</p>
+            <a href="antonette.html" class="visit">Visit Portfolio</a>
+        </div>
+
+        <div class="member animate__animated animate__fadeInUp">
+            <img src="marg.jpg" alt="Marg Gieleth Ching">
+            <h3>Margieleth Ching</h3>
+            <p class="role">Member</p>
+            <a href="marg.html" class="visit">Visit Portfolio</a>
+        </div>
+
+        <div class="member animate__animated animate__fadeInUp">
+            <img src="gab.jpg" alt="Gab Torres">
+            <h3>Ted Joaquim De Gala</h3>
+            <p class="role">Member</p>
+            <a href="gab.html" class="visit">Visit Portfolio</a>
+        </div>
+
+        <div class="member animate__animated animate__fadeInUp">
+            <img src="shiela.jpg" alt="Shiela Mae Colonge">
+            <h3>Shiela Mae Colonge</h3>
+            <p class="role">Member</p>
+            <a href="shiela.html" class="visit">Visit Portfolio</a>
+        </div>
+
+        <div class="member animate__animated animate__fadeInUp">
+            <img src="cedrick.jpg" alt="Cedrick Alejo">
+            <h3>Cedrick Alejo</h3>
+            <p class="role">Member</p>
+            <a href="cedrick.html" class="visit">Visit Portfolio</a>
+        </div>
+    </section>
+
+    <footer class="animate__animated animate__fadeInUp">
+        <img src="uep-logo.png" alt="UEP Logo">
+        <p>© 2025 Group 2 | University of Eastern Pangasinan</p>
+        <p>All Rights Reserved</p>
+    </footer>
+</body>
+</html>

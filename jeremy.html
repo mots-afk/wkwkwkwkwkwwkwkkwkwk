@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jeremy Kim Jovenal — Portfolio</title>
+  <link rel="stylesheet" href="animate.min.css" />
+  <style>
+    :root {
+      --accent: #3e206d;
+      --accent-2: #b983ff;
+      --muted: #6e6e6e;
+      --card: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, Helvetica, Arial;
+      background: #f6f6f8;
+      color: #222;
+    }
+
+    .wrap {
+      max-width: 900px;
+      margin: 36px auto;
+      padding: 26px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    header img.logo {
+      width: 72px;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    header p {
+      color: var(--muted);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 22px 0;
+    }
+
+    .photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 2px solid var(--accent-2);
+    }
+
+    .name {
+      font-size: 1.25rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .role {
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #fff;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 6px 18px rgba(30, 30, 60, 0.06);
+      margin-top: 20px;
+    }
+
+    h3 {
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    p.small {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul.skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+    }
+
+    ul.skills li {
+      background: #f1eaff;
+      color: var(--accent);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding: 18px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .photo {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="animate__animated animate__fadeInDown">
+      <img src="uep-logo.png" alt="UEP logo" class="logo" />
+      <div>
+        <h1>Jeremy Kim Jovenal</h1>
+        <p>Leader — Group 2</p>
+      </div>
+      <div style="margin-left: auto;">
+        <a href="index.html" class="btn btn-primary">Back to Portfolio</a>
+      </div>
+    </header>
+
+    <div class="hero animate__animated animate__fadeInUp">
+      <img src="jeremy.jpg" alt="Jeremy photo" class="photo" />
+      <div>
+        <div class="name">Jeremy Kim Jovenal</div>
+        <div class="role">Leader</div>
+        <div style="margin-top: 12px;">
+          <a href="index.html" class="btn btn-primary">Back to Group Portfolio</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display: flex; gap: 18px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 220px;">
+          <h3>About</h3>
+          <p class="small">
+            A creative soul who loves everything about the arts—from drawing and design to photography and crafts.
+            Believes that there is art in everything and finds beauty in every detail. Enjoys exploring ideas,
+            learning new things, and expressing creativity in different ways, while finding inspiration and relaxation
+            through music, reading, and watching series.
+          </p>
+        </div>
+        <div style="flex: 1; min-width: 220px;">
+          <h3>Skills</h3>
+          <ul class="skills">
+            <li>Leadership</li>
+            <li>Organization</li>
+            <li>Communication</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 18px; flex-wrap: wrap; margin-top: 18px;">
+        <div style="flex: 1; min-width: 220px;">
+          <h3>Contact</h3>
+          <p class="small">Email: <em>jovenalkim205@gmail.com</em></p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="animate__animated animate__fadeInUp">
+      © 2025 Group 2 — University of Eastern Pangasinan
+    </footer>
+  </div>
+</body>
+</html>
